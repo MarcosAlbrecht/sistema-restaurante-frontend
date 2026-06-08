@@ -36,7 +36,7 @@ Antes de iniciar, tenha instalado:
 - Backend do projeto em execucao
 
 Por padrao, o backend utiliza a porta `3333`. As instrucoes de banco de dados,
-autenticacao e upload de imagens ficam no projeto `../backend`.
+autenticacao e upload de imagens ficam no projeto `https://github.com/MarcosAlbrecht/sistema-restaurante-backend.git`.
 
 ## Variaveis de ambiente
 
@@ -48,10 +48,10 @@ API_URL=http://localhost:3333
 
 O arquivo deve ficar ao lado do `package.json`, e nao dentro da pasta `src`.
 
-| Variavel | Obrigatoria | Descricao |
-| --- | --- | --- |
-| `API_URL` | Sim | URL base utilizada pelo servidor Next.js para acessar a API |
-| `NEXT_PUBLIC_API_URL` | Nao | Alternativa publica para a URL da API |
+| Variavel              | Obrigatoria | Descricao                                                   |
+| --------------------- | ----------- | ----------------------------------------------------------- |
+| `API_URL`             | Sim         | URL base utilizada pelo servidor Next.js para acessar a API |
+| `NEXT_PUBLIC_API_URL` | Nao         | Alternativa publica para a URL da API                       |
 
 O projeto prioriza `NEXT_PUBLIC_API_URL` quando as duas variaveis existem.
 Como as requisicoes atuais sao intermediadas pelo servidor do Next.js, prefira
@@ -102,10 +102,10 @@ npm run dev
 
 ## Scripts
 
-| Comando | Descricao |
-| --- | --- |
-| `npm run dev` | Inicia o servidor de desenvolvimento |
-| `npm run build` | Gera o build de producao |
+| Comando         | Descricao                            |
+| --------------- | ------------------------------------ |
+| `npm run dev`   | Inicia o servidor de desenvolvimento |
+| `npm run build` | Gera o build de producao             |
 | `npm run start` | Inicia a aplicacao a partir do build |
 
 Para validar a aplicacao em modo de producao:
@@ -140,15 +140,15 @@ correspondente ao seu perfil.
 
 ## Rotas principais
 
-| Rota | Acesso | Descricao |
-| --- | --- | --- |
-| `/login` | Publico | Autenticacao |
-| `/register` | Publico | Cadastro de usuario |
-| `/dashboard` | ADMIN | Gerenciamento de pedidos |
-| `/dashboard/products` | ADMIN | Gerenciamento de produtos |
-| `/dashboard/categories` | ADMIN | Gerenciamento de categorias |
-| `/staff` | STAFF ou ADMIN | Abertura de pedidos |
-| `/staff/order/[id]` | STAFF ou ADMIN | Edicao dos itens de um pedido |
+| Rota                    | Acesso         | Descricao                     |
+| ----------------------- | -------------- | ----------------------------- |
+| `/login`                | Publico        | Autenticacao                  |
+| `/register`             | Publico        | Cadastro de usuario           |
+| `/dashboard`            | ADMIN          | Gerenciamento de pedidos      |
+| `/dashboard/products`   | ADMIN          | Gerenciamento de produtos     |
+| `/dashboard/categories` | ADMIN          | Gerenciamento de categorias   |
+| `/staff`                | STAFF ou ADMIN | Abertura de pedidos           |
+| `/staff/order/[id]`     | STAFF ou ADMIN | Edicao dos itens de um pedido |
 
 ## Estrutura do projeto
 
