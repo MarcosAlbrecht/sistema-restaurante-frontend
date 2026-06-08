@@ -36,7 +36,7 @@ Antes de iniciar, tenha instalado:
 - Backend do projeto em execucao
 
 Por padrao, o backend utiliza a porta `3333`. As instrucoes de banco de dados,
-autenticacao e upload de imagens ficam no projeto `https://github.com/MarcosAlbrecht/sistema-restaurante-backend.git`.
+autenticacao e upload de imagens ficam no projeto [Backend](https://github.com/MarcosAlbrecht/sistema-restaurante-backend.git).
 
 ## Variaveis de ambiente
 
